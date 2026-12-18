@@ -19,14 +19,14 @@
 
 | 項目 | 内容 |
 | --- | --- |
-| Beat Saber | 1.40.4 |
-| 依存 MOD | BSIPA ^4.3.6 / AssetBundleLoadingTools ^1.1.10 / CatCore ^1.1.0 / SiraUtil ^3.2.1 |
+| Beat Saber | 1.47.0 |
+| 依存 MOD | BSIPA ^4.3.8 / AssetBundleLoadingTools ^1.2.0 / CatCore ^1.1.0 || ^2.0.0-alpha2 / SiraUtil ^3.5.1 |
 
 ## インストール
 
-1. Beat Saber を 1.40.4 に合わせる (BSManager などのバージョン管理ツールを推奨)
+1. Beat Saber を 1.47.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
 2. BSIPA と上記の依存 MOD をインストールする
-3. [Releases](https://github.com/denpadokei/StreamPartyCommand/releases) から `StreamPartyCommand-5.1.0-bs1.40.4.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
+3. [Releases](https://github.com/denpadokei/StreamPartyCommand/releases) から `StreamPartyCommand-6.0.0-bs1.47.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
 
 ## 使い方
 
