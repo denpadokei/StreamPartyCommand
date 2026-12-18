@@ -20,7 +20,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | Beat Saber | 1.47.0 |
-| 依存 MOD | BSIPA ^4.3.8 / AssetBundleLoadingTools ^1.2.0 / CatCore 1.1.0 以上 (2.0.0-alpha2 以上も可) / SiraUtil ^3.5.1 |
+| 依存 MOD | BSIPA ^4.3.8 / AssetBundleLoadingTools ^1.2.0 / CatCore 1.1.0 以上 (2.0.0-alpha2 以上も可) / BeatSaberMarkupLanguage ^1.14.3 / SiraUtil ^3.5.1 |
 
 ## インストール
 
