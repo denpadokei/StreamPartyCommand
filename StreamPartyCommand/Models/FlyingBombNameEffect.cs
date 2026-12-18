@@ -23,8 +23,9 @@ namespace StreamPartyCommand.Models
                 this._text = this.gameObject.AddComponent<TextMeshPro>();
             }
             yield return new WaitWhile(() => !this._text);
-            if (this._fontAssetReader.MainFont != null) {
-                this._text.font = this._fontAssetReader.MainFont;
+            var mainFont = this._fontAssetReader != null ? this._fontAssetReader.MainFont : null;
+            if (mainFont != null) {
+                this._text.font = mainFont;
             }
             this._text.alignment = TextAlignmentOptions.Center;
             this._text.fontSize = 30;
