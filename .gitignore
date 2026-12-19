@@ -361,3 +361,7 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Local-only CatCore 2.0 flavor binaries (do not commit)
+Libs/CatCore2/
+StreamPartyCommand/Libs/CatCore2/

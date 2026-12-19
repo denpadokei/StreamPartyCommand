@@ -76,7 +76,8 @@
       <SpecificVersion>False</SpecificVersion>
     </Reference>
     <Reference Include="CatCore">
-      <HintPath>$(BeatSaberDir)\Libs\CatCore.dll</HintPath>
+      <HintPath Condition="'$(CatCoreFlavor)' != '2.0.0'">$(BeatSaberDir)\Libs\CatCore.dll</HintPath>
+      <HintPath Condition="'$(CatCoreFlavor)' == '2.0.0'">$(MSBuildProjectDirectory)\Libs\CatCore2\CatCore.dll</HintPath>
       <Private>False</Private>
       <SpecificVersion>False</SpecificVersion>
     </Reference>
@@ -254,4 +255,14 @@
   </ItemGroup>
   <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- CatCore flavor: BeatMods (default, CatCore 1.1.0) or 2.0.0 (Libs\CatCore2\CatCore.dll). -->
+  <!-- CatCore 2.0 flavor: bundle CatCore into the release artifact/zip (not on BeatMods). -->
+  <Target Name="AddCatCoreToOutput" AfterTargets="BSMT_SetOutputs" BeforeTargets="CopyToArtifactDestination" Condition="'$(CatCoreFlavor)' == '2.0.0'">
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)\Libs\CatCore2\CatCore.dll')" Text="CatCoreFlavor=2.0.0 requires $(MSBuildProjectDirectory)\Libs\CatCore2\CatCore.dll. Place the local-only CatCore 2.0 files under Libs\CatCore2." />
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)\Libs\CatCore2\CatCore.manifest')" Text="CatCoreFlavor=2.0.0 requires $(MSBuildProjectDirectory)\Libs\CatCore2\CatCore.manifest. Place the local-only CatCore 2.0 files under Libs\CatCore2." />
+    <ItemGroup>
+      <OutputCopy Include="$(MSBuildProjectDirectory)\Libs\CatCore2\CatCore.dll" OutputPath="Libs\CatCore.dll" />
+      <OutputCopy Include="$(MSBuildProjectDirectory)\Libs\CatCore2\CatCore.manifest" OutputPath="Plugins\CatCore.manifest" />
+    </ItemGroup>
+  </Target>
 </Project>
