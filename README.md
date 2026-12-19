@@ -20,13 +20,18 @@
 | 項目 | 内容 |
 | --- | --- |
 | Beat Saber | 1.47.0 |
-| 依存 MOD | BSIPA ^4.3.8 / AssetBundleLoadingTools ^1.2.0 / CatCore 1.1.0 以上 (2.0.0-alpha2 以上も可) / BeatSaberMarkupLanguage ^1.14.3 / SiraUtil ^3.5.1 |
+| 依存 MOD | BSIPA ^4.3.8 / AssetBundleLoadingTools ^1.2.0 / CatCore 1.1.0 以上 (2.0.0-alpha2 以上も可) / BeatSaberMarkupLanguage ^1.14.3 / SiraUtil ^3.5.1 / SongCore ^3.17.0 |
 
 ## インストール
 
 1. Beat Saber を 1.47.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
 2. BSIPA と上記の依存 MOD をインストールする
-3. [Releases](https://github.com/denpadokei/StreamPartyCommand/releases) から `StreamPartyCommand-6.0.0-bs1.47.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
+3. [Releases](https://github.com/denpadokei/StreamPartyCommand/releases) から `StreamPartyCommand-6.1.0-bs1.47.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
+
+リリースには次の 2 つの zip が含まれる。
+
+- `StreamPartyCommand-6.1.0-bs1.47.0.zip` … BeatMods 登録版の CatCore 1.1.0 向け。通常はこちらを使う
+- `StreamPartyCommand-6.1.0-bs1.47.0-CatCore2.zip` … CatCore 2.0.0-alpha2 同梱版 (`Libs/CatCore.dll` と `Plugins/CatCore.manifest` を含む)。CatCore 2.0 を使っているユーザー向け
 
 ## 使い方
 
